@@ -11,10 +11,10 @@ function App() {
     <div className="min-h-screen bg-gray-50">
       <Navbar />
 
-      <main className="max-w-8xl mx-auto px-4 lg:px-6 py-6 lg:py-8 y-8">
-        <div className="flex flex-col xl:flex-row gap-6 lg:gap-8">
+      <main className="max-w-8xl mx-auto px-3 sm:px-4 lg:px-6 py-4 sm:py-6 lg:py-8">
+        <div className="flex flex-col xl:flex-row gap-4 sm:gap-6 lg:gap-8">
           {/* Main Content */}
-          <div className="flex-1 space-y-6 lg:space-y-8">
+          <div className="flex-1 space-y-4 sm:space-y-6 lg:space-y-8">
             <OrderHeader />
 
             <ClientCard
@@ -29,7 +29,7 @@ function App() {
           </div>
 
           {/* Sidebar */}
-          <aside className="w-full xl:w-[600px] space-y-6 lg:space-y-8">
+          <aside className="w-full xl:w-[600px] space-y-4 sm:space-y-6 lg:space-y-8">
             <KeyVisuals />
             <LayoutSketches />
           </aside>
